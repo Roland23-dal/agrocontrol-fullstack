@@ -1,0 +1,9 @@
+{
+  "framework": "angular",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build:prod",
+  "outputDirectory": "dist/agrocontrol-web/browser",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
