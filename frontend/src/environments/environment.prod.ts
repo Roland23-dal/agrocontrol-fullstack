@@ -11,5 +11,5 @@
  */
 export const environment = {
   production: true,
-  apiUrl: 'https://REEMPLAZA-POR-TU-BACKEND.onrender.com/api',
+  apiUrl: 'https://agrocontrol-backend-1u4h.onrender.com/api',
 };
